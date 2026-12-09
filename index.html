@@ -3,86 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>여쿨라 근본템 리스트</title>
-<meta name="claude:search" content="뷰티 계정 picky.moa가 댓글 이벤트로 나눠주는 여름 쿨톤 라이트 근본템 리스트 페이지예요. 아주 연한 라벤더핑크 단색 배경 위에 팔레트, 블러셔, 립 제품을 이름과 구매 버튼 순서로 세로 목록에 나열했어요. 링크인바이오 스타일의 추천템 모음이에요.">
+<title>picky.moa 링크</title>
+<meta name="claude:search" content="뷰티 인스타그램 계정 picky.moa의 프로필 링크 페이지예요. 반짝이는 핑크 펄 배경 위에 하트 쿠션 프로필 사진과 직접 써보고 남긴 근본템 추천 목록이 한 줄에 세 개씩 썸네일 카드로 놓여 있어요. 링크트리 같은 링크인바이오 페이지예요.">
 <style>
 @font-face{font-family:"Wanted Sans";src:url(fonts/WantedSansVariable.woff2) format("woff2-variations"),url(fonts/WantedSansVariable.woff2) format("woff2");font-weight:400 1000;font-display:swap}
 /* VOICE everyday, soft and dreamy, a coduk friend's vanity
    IDEA a satin-lined keepsake box of kept items, under rippling light
-   PICTURE calm lavender-pink ground, white list boxes
-   COLOUR pale lavender-pink ground #F7EEF4, deep berry ink #4E2238, berry accent #B4466F, frosted white cards
+   PICTURE shimmering pink satin light filling the whole screen, product cards on top
+   COLOUR satin pink ground, deep berry ink #4E2238, berry accent #B4466F, frosted white cards
    TYPE Wanted Sans: 700 for titles, 400 for text
    LAYOUT one centred 480px column: profile, section chips, cards; same on phone */
-:root{color-scheme:light;--bg:#F7EEF4;--ink:#4E2238;--soft:#7A4A5E;--acc:#B4466F;--card:#FFFFFF;--line:rgba(180,70,111,.18)}
+:root{color-scheme:light;--bg:#F2C9D5;--ink:#4E2238;--soft:#7A4A5E;--acc:#B4466F;--card:rgba(255,248,250,.78);--line:rgba(180,70,111,.18)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.55 "Wanted Sans",system-ui,sans-serif;overflow-x:clip;min-height:100svh}
+.sky{position:fixed;inset:0;z-index:0;background:url(bg.jpg) center/cover no-repeat,#F2C9D5;overflow:hidden}
+.sky::before{content:"";position:absolute;inset:0;background:rgba(255,246,249,.38);z-index:1}
+.sky::after{z-index:2;content:"";position:absolute;inset:-20%;background:radial-gradient(40% 18% at 30% 30%,rgba(255,255,255,.35),transparent 70%),radial-gradient(30% 14% at 70% 55%,rgba(255,255,255,.28),transparent 70%),radial-gradient(35% 16% at 40% 80%,rgba(255,255,255,.25),transparent 70%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-4%,-2%,0)}to{transform:translate3d(4%,3%,0)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:32px 16px 48px}
 </style>
 </head>
 <body>
+<div class="sky" aria-hidden="true"></div>
 <main>
+
 <style>
-.me{text-align:center;padding:4px 0 16px}
-.me img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.85);box-shadow:0 6px 20px rgba(120,40,70,.18);display:block;margin:0 auto}
-.me p{margin:10px 0 0;font-size:14px;color:var(--soft)}
-.me h1{margin:4px 0 0;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-.01em}
-.hi{margin:12px 0 0;font-size:14.5px;line-height:1.7;color:var(--ink);word-break:keep-all}
-.box{margin-top:16px;padding:0 18px 6px;background:var(--card);border-radius:20px;overflow:hidden}
-.box h2{display:block;margin:0 -18px 2px;padding:13px 18px;background:#E9CFDD;color:#983A5D;text-align:center;font-weight:700;font-size:16px;line-height:1.2;letter-spacing:.01em}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.row:last-child{border-bottom:0}
-.row .t1{margin:0;font-size:14px;line-height:1.4;word-break:keep-all}
-.row .t1 b{font-weight:700}
-.row .t1 span{font-weight:400}
-.row .t2{margin:2px 0 0;font-size:16px;line-height:1.4;font-weight:700;word-break:keep-all}
-.row .cm{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--ink)}
-.row .cm.empty{color:rgba(122,74,94,.55)}
-.buy{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex:none;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:13.5px;font-weight:700}
-.buy:hover,.buy:focus-visible{background:var(--acc);outline:none}
-.buy.off{background:rgba(78,34,56,.14);color:var(--soft);pointer-events:none;font-weight:400}
-.tip{margin-top:16px;padding:16px 18px;background:var(--card);border-radius:20px}
-.tip h2{margin:0 0 10px;font-weight:700;font-size:17px}
-.tip ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:14px;line-height:1.6}
-.tip li b{font-weight:700}
-.ig{display:flex;justify-content:center;margin-top:20px}
-.ig a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
-.ig a:hover,.ig a:focus-visible{background:var(--acc);outline:none}
-.ig svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2}
-.note{margin:16px 0 0;text-align:center;font-size:13px;color:var(--soft)}
-footer{margin-top:24px;text-align:center;font-size:13px;color:var(--soft)}
+.me{text-align:center;padding:8px 0 18px}
+.me img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.85);box-shadow:0 6px 20px rgba(120,40,70,.18);display:block;margin:0 auto}
+.me p{margin:12px 0 0;font-weight:700;font-size:17px;color:var(--ink)}
+.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px;background:rgba(255,248,250,.62);border-radius:20px;border:1px solid rgba(255,255,255,.7)}
+.chips a{position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:64px;padding:10px 26px 10px 12px;border-radius:14px;background:rgba(255,255,255,.85);color:var(--ink);text-decoration:none;border:1px solid var(--line);transition:background .2s,color .2s}
+.chips a small{font-size:11.5px;line-height:1.2;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips a strong{font-size:14.5px;line-height:1.25;font-weight:700;word-break:keep-all}
+.chips a svg{position:absolute;right:9px;top:50%;width:14px;height:14px;margin-top:-7px;stroke:var(--acc);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.chips a .n{position:absolute;right:8px;top:7px;font-size:10.5px;color:var(--soft)}
+.chips a:hover,.chips a:focus-visible{border-color:var(--acc);outline:none}
+.chips a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips a.on small,.chips a.on .n{color:rgba(255,255,255,.75)}
+.chips a.on svg{stroke:#fff}
+@media(max-width:360px){.chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <header class="me">
 <img src="profile.jpg" alt="핑크 새틴 하트 쿠션 프로필 사진">
 <p>@picky.moa</p>
-<h1>여쿨라 근본템 리스트</h1>
-<p class="hi">댓글 남겨주셔서 감사합니다!<br>앞으로도 직접 써보고 예쁜 제품들만 모아서 보여 드릴게요💗<br>팔로우 해주시고 쿨톤템 같이 얘기해요🥰</p>
 </header>
-<div id="list"></div>
-<div class="ig"><a href="https://www.instagram.com/picky.moa/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg>@picky.moa</a></div>
-<footer>© picky.moa</footer>
+<nav class="chips" aria-label="카테고리 바로가기" id="chips"></nav>
+
+<style>
+.sec{margin-top:22px;scroll-margin-top:16px}
+.sec h2{font:700 21px/1.2 "Wanted Sans",system-ui,sans-serif;margin:0 0 4px;letter-spacing:-.01em}
+.sec .sub{margin:0 0 12px;color:var(--soft);font-size:14px}
+.list{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px;overscroll-behavior-x:contain}
+.list::-webkit-scrollbar{display:none}
+.list>.item{flex:0 0 calc((100% - 20px)/3);scroll-snap-align:start}
+.list.many>.item{flex-basis:calc((100% - 30px)/3.3)}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.arrows{display:flex;gap:6px;flex:none}
+.arrows button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.75);color:var(--ink);font:700 16px/1 "Wanted Sans",system-ui,sans-serif;cursor:pointer}
+.arrows button:hover,.arrows button:focus-visible{background:#fff;outline:2px solid var(--acc);outline-offset:1px}
+.item{display:flex;flex-direction:column;gap:8px;padding:8px 8px 10px;background:var(--card);border-radius:16px;border:1px solid rgba(255,255,255,.7)}
+.thumb{aspect-ratio:1;border-radius:12px;overflow:hidden;background:linear-gradient(145deg,#FBE3EA,#F1C3D2);display:grid;place-items:center}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb span{font:700 14px/1 "Wanted Sans",system-ui,sans-serif;color:var(--acc)}
+.nm{text-align:center;word-break:keep-all}
+.nm .br{display:block;font-size:12px;line-height:1.3;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm b{font-weight:700;font-size:13.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.go{margin-top:2px;justify-content:center;white-space:nowrap;padding:0 10px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-family:inherit;font-weight:400;font-size:13px;min-height:40px;display:flex;align-items:center}
+.go:hover,.go:focus-visible{background:var(--acc);outline:none}
+.go.off{background:rgba(78,34,56,.16);color:var(--soft);pointer-events:none}
+.note{margin:18px 0 0;text-align:center;font-size:13px;color:var(--soft)}
+footer{margin-top:28px;text-align:center;font-size:13px;color:var(--soft)}
+@media(max-width:340px){.list>.item,.list.many>.item{flex-basis:calc((100% - 10px)/2.2)}}
+</style>
+<div id="secs"></div>
+<p class="note">제품 사진과 구매 링크는 아직 연결 전이에요.</p>
+<footer>© picky.moa · 덜 사고, 잘 사는 법</footer>
 </main>
+
 <script>
 {
-const GROUPS=[
-  {title:"팔레트",items:[
-    {brand:"웨이크메이크",name:"소프트 블러링 아이팔레트",color:"10 레이지 핑크 블러링",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180532"},
-    {brand:"홀리카홀리카",name:"마이페이브 무드 아이팔레트",color:"13 얼모스트 그레이프",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344"}]},
-  {title:"블러셔",items:[
-    {brand:"크리니크",name:"치크 팝",color:"21 발레리나 팝",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158991"},
-    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"03 팬지 라벤더",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
-    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"05 소프티 로즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
-    {brand:"VDL",name:"치크스테인 블러셔",color:"08 모브 헤이즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184299"}]},
-  {title:"립",items:[
-    {brand:"샤넬",name:"루쥬 코코 플래쉬",color:"118 프리즈",c:"",url:"https://www.chanel.com/kr/makeup/p/174118/rouge-coco-flash-hydrating-vibrant-shine-lip-colour/"},
-    {brand:"입생로랑",name:"캔디 글로우 립밤",color:"44B 누드 라발리에",c:"",url:"https://www.yslbeautykr.com/ko_KR/product/%EB%A6%BD%EB%B0%A4/%EC%BA%94%EB%94%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A6%BD%EB%B0%A4/APAC-1004637-YSL.html?dwvar_APAC-1004637-YSL_color=YSL%20LOVESHINE%20BALM%2044B"},
-    {brand:"오드타입",name:"언씬 벌룬 틴트",color:"592 릴리",c:"",url:"https://www.musinsa.com/products/3882622"},
-    {brand:"오드타입",name:"언씬 벌룬 틴트",color:"515 환희",c:"",url:"https://www.musinsa.com/products/3882622"},
-    {brand:"롬앤",name:"글래스팅 컬러 글로스",color:"24 크림베베",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000197231"}]}
+const SECTIONS=[
+  {id:"always-color",kick:"쟁임템",label:"색조",chip:"쟁임템 · 색조",title:"쟁임템 · 색조",sub:"재구매 잘 안 하는 코덕이 떨어지기 전에 쟁이는 것",tag:"색조",items:[
+    {brand:"케어드",name:"컬러립밤",c:"자외선 차단까지 되는 컬러립밤, 쌩얼에 하나만 바를 때",url:""},
+    {brand:"페리페라",name:"스키니 아이브로우 8호",c:"3분 메이크업의 눈썹 담당",url:""}]},
+  {id:"always-base",kick:"쟁임템",label:"기초",chip:"쟁임템 · 기초",title:"쟁임템 · 기초",sub:"일 년 내내 손이 가는 기초",tag:"기초",items:[
+    {brand:"코스알엑스",name:"펩타이드 세럼",c:"이름은 세럼, 제형은 쫀쫀한 토너. 일 년 내내 첫 단계",url:""},
+    {brand:"아드망",name:"선앰플",c:"매일 바르는 선케어",url:""}]},
+  {id:"always-tools",kick:"쟁임템",label:"소모품",chip:"쟁임템 · 소모품",title:"쟁임템 · 소모품",sub:"화장품보다 소모품이 피부를 바꿔요",tag:"소모",items:[
+    {brand:"스킨푸드",name:"당근패드",c:"닦토도, 반 갈라 얹기도 되는 국밥템. 원단이 압도적으로 부드러움",url:""},
+    {brand:"시루콧토",name:"화장솜 (빨간색)",c:"아이메이크업 지우는 용. 50통은 샀을 듯",url:""},
+    {brand:"일회용",name:"페이스타월",c:"세안 직후엔 수건 말고 이걸로 톡톡",url:""}]},
+  {id:"barrier",kick:"건조한 계절",label:"장벽 루틴",chip:"장벽 루틴",title:"건조한 계절 장벽 루틴",sub:"피부 뒤집혔을 땐 패드부터 끊고 이렇게",tag:"장벽",items:[
+    {brand:"코스알엑스",name:"펩타이드 세럼",c:"닦토 대신 첫 단계로 수분 깔기",url:""},
+    {brand:"듀이트리",name:"AC 딥 장벽 진정 앰플",c:"찬바람 맞은 날, 메가 판테놀로 진정",url:""}]},
+  {id:"onestep",kick:"바쁜 날",label:"원스텝 클렌징",chip:"원스텝 클렌징",title:"세수도 사치인 날",sub:"단계는 줄이고, 원스텝으로 끝내는 클렌징",tag:"세안",items:[
+    {brand:"프리메라",name:"오일투폼",c:"오일에서 폼으로, 한 번에 끝",url:""},
+    {brand:"히야",name:"클렌징워터",c:"씻을 힘도 없는 밤에 화장솜 한 장으로",url:""}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-document.getElementById('list').innerHTML=GROUPS.map(g=>`<section class="box"><h2>${esc(g.title)}</h2>${g.items.map(it=>`<div class="row"><div><p class="t1"><b>${esc(it.brand)}</b> <span>${esc(it.name)}</span></p><p class="t2">${esc(it.color)}</p></div>${it.url?`<a class="buy" href="${esc(it.url)}" target="_blank" rel="noopener">구매링크</a>`:`<span class="buy off" aria-disabled="true">준비 중</span>`}</div>`).join('')}</section>`).join('');
+document.getElementById('chips').innerHTML=SECTIONS.map(s=>`<a href="#${s.id}" data-id="${s.id}"><small>${esc(s.kick)}</small><strong>${esc(s.label)}</strong><span class="n">${s.items.length}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>`).join('');
+document.getElementById('secs').innerHTML=SECTIONS.map(s=>`<section class="sec" id="${s.id}"><div class="hd"><div><h2>${esc(s.title)}</h2><p class="sub">${esc(s.sub)}</p></div>${s.items.length>3?`<div class="arrows"><button type="button" data-dir="-1" aria-label="이전 제품">‹</button><button type="button" data-dir="1" aria-label="다음 제품">›</button></div>`:''}</div><div class="list${s.items.length>3?' many':''}" tabindex="0" aria-label="${esc(s.title)} 제품 목록">${s.items.map(it=>`<div class="item"><div class="thumb">${it.img?`<img src="${esc(it.img)}" alt="${esc((it.brand?it.brand+" ":"")+it.name)}" loading="lazy">`:`<span aria-hidden="true">${esc(s.tag)}</span>`}</div><div class="nm" title="${esc(it.c)}"><span class="br">${esc(it.brand||"")}</span><b>${esc(it.name)}</b></div>${it.url?`<a class="go" href="${esc(it.url)}" target="_blank" rel="noopener">보러 가기</a>`:`<span class="go off" aria-disabled="true">준비 중</span>`}</div>`).join('')}</div></section>`).join('');
+const secs=document.getElementById('secs');
+const chipLinks=[...document.querySelectorAll('#chips a')];
+const setOn=id=>chipLinks.forEach(a=>a.classList.toggle('on',a.dataset.id===id));
+if('IntersectionObserver' in window){const spy=new IntersectionObserver(es=>{const v=es.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];if(v)setOn(v.target.id)},{rootMargin:'-20% 0px -60% 0px'});document.querySelectorAll('.sec').forEach(el=>spy.observe(el))}
+chipLinks.forEach(a=>a.addEventListener('click',()=>setOn(a.dataset.id)));
+const step=(list,dir)=>{const card=list.querySelector('.item');const w=card?card.getBoundingClientRect().width+10:list.clientWidth;list.scrollBy({left:dir*w,behavior:'smooth'})};
+secs.addEventListener('click',e=>{const b=e.target.closest('.arrows button');if(!b)return;const list=b.closest('.sec').querySelector('.list');step(list,Number(b.dataset.dir))});
+secs.addEventListener('keydown',e=>{const list=e.target.closest('.list');if(!list)return;if(e.key==='ArrowRight'){e.preventDefault();step(list,1)}else if(e.key==='ArrowLeft'){e.preventDefault();step(list,-1)}});
 }
 </script>
 </body>
