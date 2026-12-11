@@ -77,10 +77,14 @@ const GROUPS=[
     {brand:"VDL",name:"치크스테인 블러셔",color:"08 모브 헤이즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184299"}]},
   {title:"립",items:[
     {brand:"샤넬",name:"루쥬 코코 플래쉬",color:"118 프리즈",c:"",url:"https://www.chanel.com/kr/makeup/p/174118/rouge-coco-flash-hydrating-vibrant-shine-lip-colour/"},
-    {brand:"입생로랑",name:"캔디 글로우 립밤",color:"44B 누드 라발리에",c:"",url:"https://www.yslbeautykr.com/ko_KR/product/%EB%A6%BD%EB%B0%A4/%EC%BA%94%EB%94%94-%EA%B8%80%EB%A1%9C%EC%9A%B0-%EB%A6%BD%EB%B0%A4/APAC-1004637-YSL.html?dwvar_APAC-1004637-YSL_color=YSL%20LOVESHINE%20BALM%2044B"},
     {brand:"오드타입",name:"언씬 벌룬 틴트",color:"592 릴리",c:"",url:"https://www.musinsa.com/products/3882622"},
     {brand:"오드타입",name:"언씬 벌룬 틴트",color:"515 환희",c:"",url:"https://www.musinsa.com/products/3882622"},
-    {brand:"롬앤",name:"글래스팅 컬러 글로스",color:"24 크림베베",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000197231"}]}
+    {brand:"롬앤",name:"글래스팅 컬러 글로스",color:"24 크림베베",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000197231"},
+    {brand:"클리오",name:"벨벳 립 펜슬",color:"12 블러쉬 핑크",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189033"},
+    {brand:"퓌",name:"립앤치크 글로이 젤리팟",color:"JM01 콩포트",c:"",url:"https://fwee.kr/product/%ED%93%8C-%EB%A6%BD%EC%95%A4%EC%B9%98%ED%81%AC-%EA%B8%80%EB%A1%9C%EC%9D%B4-%EC%A0%A4%EB%A6%AC%ED%8C%9F-19-colors/195/"}]},
+  {title:"아이·브로우",items:[
+    {brand:"투쿨포스쿨",name:"아트클래스 바이로댕 프로타주 펜슬",color:"14 피치블룸",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238890"},
+    {brand:"페리페라",name:"스피디 스키니 브로우",color:"08 토프베이지",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000138671"}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 document.getElementById('list').innerHTML=GROUPS.map(g=>`<section class="box"><h2>${esc(g.title)}</h2>${g.items.map(it=>`<div class="row"><div><p class="t1"><b>${esc(it.brand)}</b> <span>${esc(it.name)}</span></p><p class="t2">${esc(it.color)}</p></div>${it.url?`<a class="buy" href="${esc(it.url)}" target="_blank" rel="noopener">구매링크</a>`:`<span class="buy off" aria-disabled="true">준비 중</span>`}</div>`).join('')}</section>`).join('');
