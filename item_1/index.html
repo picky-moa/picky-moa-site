@@ -40,16 +40,16 @@ main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:32px 16px
 .row .t2{margin:2px 0 0;font-size:16px;line-height:1.4;font-weight:700;word-break:keep-all}
 .row .cm{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--ink)}
 .row .cm.empty{color:rgba(122,74,94,.55)}
-.buy{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex:none;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:13.5px;font-weight:700}
-.buy:hover,.buy:focus-visible{background:var(--acc);outline:none}
+.buy{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex:none;min-height:40px;padding:0 16px;border-radius:999px;background:#983A5D;color:#fff;text-decoration:none;font-size:13.5px;font-weight:700}
+.buy:hover,.buy:focus-visible{background:#7E2C4B;outline:none}
 .buy.off{background:rgba(78,34,56,.14);color:var(--soft);pointer-events:none;font-weight:400}
 .tip{margin-top:16px;padding:16px 18px;background:var(--card);border-radius:20px}
 .tip h2{margin:0 0 10px;font-weight:700;font-size:17px}
 .tip ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:14px;line-height:1.6}
 .tip li b{font-weight:700}
 .ig{display:flex;justify-content:center;margin-top:20px}
-.ig a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
-.ig a:hover,.ig a:focus-visible{background:var(--acc);outline:none}
+.ig a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:#983A5D;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.ig a:hover,.ig a:focus-visible{background:#7E2C4B;outline:none}
 .ig svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2}
 .note{margin:16px 0 0;text-align:center;font-size:13px;color:var(--soft)}
 footer{margin-top:24px;text-align:center;font-size:13px;color:var(--soft)}
@@ -67,14 +67,6 @@ footer{margin-top:24px;text-align:center;font-size:13px;color:var(--soft)}
 <script>
 {
 const GROUPS=[
-  {title:"팔레트",items:[
-    {brand:"웨이크메이크",name:"소프트 블러링 아이팔레트",color:"10 레이지 핑크 블러링",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180532"},
-    {brand:"홀리카홀리카",name:"마이페이브 무드 아이팔레트",color:"13 얼모스트 그레이프",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344"}]},
-  {title:"블러셔",items:[
-    {brand:"크리니크",name:"치크 팝",color:"21 발레리나 팝",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158991"},
-    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"03 팬지 라벤더",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
-    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"05 소프티 로즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
-    {brand:"VDL",name:"치크스테인 블러셔",color:"08 모브 헤이즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184299"}]},
   {title:"립",items:[
     {brand:"샤넬",name:"루쥬 코코 플래쉬",color:"118 프리즈",c:"",url:"https://www.chanel.com/kr/makeup/p/174118/rouge-coco-flash-hydrating-vibrant-shine-lip-colour/"},
     {brand:"오드타입",name:"언씬 벌룬 틴트",color:"592 릴리",c:"",url:"https://www.musinsa.com/products/3882622"},
@@ -82,6 +74,14 @@ const GROUPS=[
     {brand:"롬앤",name:"글래스팅 컬러 글로스",color:"24 크림베베",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000197231"},
     {brand:"클리오",name:"벨벳 립 펜슬",color:"12 블러쉬 핑크",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189033"},
     {brand:"퓌",name:"립앤치크 글로이 젤리팟",color:"JM01 콩포트",c:"",url:"https://fwee.kr/product/%ED%93%8C-%EB%A6%BD%EC%95%A4%EC%B9%98%ED%81%AC-%EA%B8%80%EB%A1%9C%EC%9D%B4-%EC%A0%A4%EB%A6%AC%ED%8C%9F-19-colors/195/"}]},
+  {title:"블러셔",items:[
+    {brand:"크리니크",name:"치크 팝",color:"21 발레리나 팝",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158991"},
+    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"03 팬지 라벤더",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
+    {brand:"비디비치",name:"페탈 글로우 크림 블러시",color:"05 소프티 로즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225392"},
+    {brand:"VDL",name:"치크스테인 블러셔",color:"08 모브 헤이즈",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184299"}]},
+  {title:"팔레트",items:[
+    {brand:"웨이크메이크",name:"소프트 블러링 아이팔레트",color:"10 레이지 핑크 블러링",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180532"},
+    {brand:"홀리카홀리카",name:"마이페이브 무드 아이팔레트",color:"13 얼모스트 그레이프",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344"}]},
   {title:"아이·브로우",items:[
     {brand:"투쿨포스쿨",name:"아트클래스 바이로댕 프로타주 펜슬",color:"14 피치블룸",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238890"},
     {brand:"페리페라",name:"스피디 스키니 브로우",color:"08 토프베이지",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000138671"}]}
