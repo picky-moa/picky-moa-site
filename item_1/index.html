@@ -83,7 +83,7 @@ const GROUPS=[
     {brand:"홀리카홀리카",name:"마이페이브 무드 아이팔레트",color:"13 얼모스트 그레이프",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344"}]},
   {title:"아이·브로우",items:[
     {brand:"투쿨포스쿨",name:"프로타주 펜슬",color:"14 피치블룸",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238890"},
-    {brand:"페리페라",name:"스피디 스키니 브로우",color:"08 토프베이지",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000138671"}]}
+    {brand:"페리페라",name:"스피디 스키니 브로우",color:"08 토프 베이지",c:"",url:"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000138671"}]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 document.getElementById('list').innerHTML=GROUPS.map(g=>`<section class="box"><h2>${esc(g.title)}</h2>${g.items.map(it=>`<div class="row"><div><p class="t1"><b>${esc(it.brand)}</b> <span>${esc(it.name)}</span></p><p class="t2">${esc(it.color)}</p></div>${it.url?`<a class="buy" href="${esc(it.url)}" target="_blank" rel="noopener">구매링크</a>`:`<span class="buy off" aria-disabled="true">준비 중</span>`}</div>`).join('')}</section>`).join('');
